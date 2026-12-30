@@ -19,7 +19,8 @@
 
 ---
 
-## 👨‍💻 Sobre mí
+
+### Me ♡
 
 Soy un desarrollador apasionado por la tecnología y la creación de soluciones de software.
 
@@ -37,62 +38,24 @@ Actualmente estoy enfocado en desarrollar aplicaciones, construir APIs, trabajar
 ---
 
 
-## 🛠️ Tech Stack & Tools
-
-### 🌐 Web Development
+### Tech Stack & Tools
 
 <p align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-</p>
-
-### ⚙️ Backend & Desktop Development
-
-<p align="center">
-  <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" />
-  <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
-  <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
-  <img src="https://img.shields.io/badge/Windows_Forms-0078D4?style=flat-square&logo=windows&logoColor=white" />
-</p>
-
-### 📱 Mobile Development
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" />
-  <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" />
-  <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white" />
-</p>
-
-### 🗄️ Databases & Infrastructure
-
-<p align="center">
-  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-</p>
-
-### 💻 Development Tools
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Visual_Studio-5C2D91?style=flat-square&logo=visualstudio&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
-</p>
-
-### 🐧 Operating Systems
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white" />
-  <img src="https://img.shields.io/badge/Fedora-51A2DA?style=flat-square&logo=fedora&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react" />
+  &nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,visualstudio" />
+  &nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=kotlin,androidstudio" />
+  &nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=mysql,docker" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" width="48" />
+  &nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=vscode,git,github,windows,linux" />
+  <img src="https://cdn.simpleicons.org/fedora/51A2DA" width="48" />
 </p>
 
 ---
 
-### 🤖 Inteligencia Artificial
 
 <p align="center">
   Explorando e integrando herramientas de inteligencia artificial en los editores y entornos de desarrollo para mejorar la productividad, comprender código y optimizar soluciones.
@@ -104,7 +67,9 @@ Actualmente estoy enfocado en desarrollar aplicaciones, construir APIs, trabajar
 </p>
 
 
-## 🚀 Filosofía de desarrollo
+---
+
+### Filosofía de desarrollo
 
 > "El mayor miedo de empezar es el fracaso."
 

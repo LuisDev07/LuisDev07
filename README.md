@@ -1,57 +1,103 @@
+ 
+<div align="center">
+  <img
+  src="./assets/luis-banner.png"
+  width="100%"
+  alt="Luis Developer Banner"
+  style="
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(56, 189, 248, 0.20);
+  "
+/>
 
----
-<p align="center"> El mayor miedo de empezar es el fracaso. </p>
+  **Software Developer | .NET | Android | Web Development**
 
-<p align="center">
-<img width="1200" height="549" alt="3cb121100344af53350cd5d484218b6d" src="https://github.com/user-attachments/assets/d650e0f6-0b66-4392-89db-9da7253f6af5" />
-</p> 
-
-
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=20&color=ffffff&center=true&vCenter=true&width=700&lines=¡Hola!+Soy+Luis+👋;Junior+dev+|+aprendiendo+mientras+construyo+🛠️;Explorando+nuevas+tecnologías+cada+día+📚🚀;Un+commit+a+la+vez+🚀" />
-</p>   
-
----
-
-💻 Desarrollador apasionado por crear aplicaciones eficientes y escalables.  
-🚀 Actualmente trabajando en **proyectos C#, Python y Django**.  
-📚 Siempre aprendiendo nuevas tecnologías.
-
----
-
-## 🛠️ Tecnologías y herramientas
-
-- Lenguajes: C#, Python, SQL  
-- Frameworks: Django, .NET, Flask  
-- Herramientas: Git, PostgreSQL
+  <a href="https://github.com/LuisDev07">
+    <img src="https://img.shields.io/badge/GitHub-LuisDev07-181717?style=for-the-badge&logo=github" />
+  </a>
+</div>
 
 ---
 
-<p align="center">
-  <img src="https://github.com/Platane/snk/raw/output/github-contribution-grid-snake.svg" alt="Contribuciones GitHub" />
-</p>
+## 👨‍💻 Sobre mí
 
+Soy un desarrollador apasionado por la tecnología y la creación de soluciones de software.
 
+Actualmente estoy enfocado en desarrollar aplicaciones, construir APIs, trabajar con bases de datos y explorar nuevas tecnologías.
 
-## 💻 Tech Stack
-
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) 
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) 
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) 
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=white) 
-![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) 
-![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white)
-
----
-
-## 📊 GitHub Stats
-
-![](https://github-readme-stats.vercel.app/api?username=tuusuario&theme=neon&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=tuusuario&theme=neon&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=tuusuario&theme=neon&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+- 🔹 Desarrollo de aplicaciones con **C# y .NET**.
+- 🔹 Construcción de **REST APIs y aplicaciones Windows Forms**.
+- 🔹 Desarrollo web con **HTML, CSS, JavaScript y React**.
+- 🔹 Desarrollo móvil con **Kotlin y Android Studio**.
+- 🔹 Administración y diseño de bases de datos relacionales.
+- 🔹 Contenedores y entornos de desarrollo con **Docker**.
+- 🔹 Explorando Linux, especialmente **Fedora**.
+- 🔹 Integrando herramientas de **IA en mi flujo de desarrollo**.
 
 ---
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🛠️ Tech Stack
+
+### 🌐 Desarrollo Web
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+
+### ⚙️ Backend & Desarrollo de escritorio
+
+![CSharp](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Windows Forms](https://img.shields.io/badge/Windows_Forms-0078D4?style=for-the-badge&logo=windows&logoColor=white)
+
+### 📱 Desarrollo móvil
+
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
+
+### 🗄️ Bases de datos
+
+![SQL Server](https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+
+### 💻 Herramientas y entornos de desarrollo
+
+![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+### 🐧 Sistemas operativos
+
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+![Fedora](https://img.shields.io/badge/Fedora-51A2DA?style=for-the-badge&logo=fedora&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+### 🤖 Inteligencia artificial
+
+Explorando e integrando herramientas de inteligencia artificial en los editores y entornos de desarrollo para mejorar la productividad, comprender código y optimizar soluciones.
+
+---
+
+
+
+## 🚀 Filosofía de desarrollo
+
+> "El mayor miedo de empezar es el fracaso."
+
+Creo que cada proyecto es una oportunidad para aprender algo nuevo, mejorar mis habilidades y acercarme a mis objetivos.
+
+**Learn. Build. Improve. Repeat.**
+
+<div align="center">
+
+  ### 💙 Un commit a la vez...
+
+  ![Profile Views](https://komarev.com/ghpvc/?username=LuisDev07&color=0078D7&style=flat-square&label=Visitas+al+perfil)
+
+</div>

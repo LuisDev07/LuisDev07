@@ -38,21 +38,18 @@ Actualmente estoy enfocado en desarrollar aplicaciones, construir APIs, trabajar
 
 ---
 
-
 ### Tech Stack & Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react" />
-  &nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,visualstudio" />
-  &nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=kotlin,androidstudio" />
-  &nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=mysql,docker" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" width="48" />
-  &nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=vscode,git,github,windows,linux" />
-  <img src="https://cdn.simpleicons.org/fedora/51A2DA" width="48" />
+
+<table> <tr> <td align="center"> <img src="https://skillicons.dev/icons?i=html" width="48"/><br/> <sub>HTML5</sub> </td> <td align="center"> <img src="https://skillicons.dev/icons?i=css" width="48"/><br/> <sub>CSS3</sub> </td> <td align="center"> <img src="https://skillicons.dev/icons?i=js" width="48"/><br/> <sub>JavaScript</sub> </td> <td align="center"> <img src="https://skillicons.dev/icons?i=react" width="48"/><br/> <sub>React</sub> </td> </tr> </table>
+
+<table> <tr> <td align="center"> <img src="https://skillicons.dev/icons?i=cs" width="48"/><br/> <sub>C#</sub> </td> <td align="center"> <img src="https://skillicons.dev/icons?i=dotnet" width="48"/><br/> <sub>.NET</sub> </td> <td align="center"> <img src="https://skillicons.dev/icons?i=visualstudio" width="48"/><br/> <sub>Visual Studio</sub> </td> <td align="center"> <img src="https://skillicons.dev/icons?i=kotlin" width="48"/><br/> <sub>Kotlin</sub> </td> <td align="center"> <img src="https://skillicons.dev/icons?i=androidstudio" width="48"/><br/> <sub>Android Studio</sub> </td> </tr> </table>
+
+<table> <tr> <td align="center"> <img src="https://skillicons.dev/icons?i=mysql" width="48"/><br/> <sub>MySQL</sub> </td> <td align="center"> <img src="https://skillicons.dev/icons?i=docker" width="48"/><br/> <sub>Docker</sub> </td> <td align="center"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" width="48"/><br/> <sub>SQL Server</sub> </td> </tr> </table>
+
+<table> <tr> <td align="center"> <img src="https://skillicons.dev/icons?i=vscode" width="48"/><br/> <sub>VS Code</sub> </td> <td align="center"> <img src="https://skillicons.dev/icons?i=git" width="48"/><br/> <sub>Git</sub> </td> <td align="center"> <img src="https://skillicons.dev/icons?i=github" width="48"/><br/> <sub>GitHub</sub> </td> <td align="center"> <img src="https://skillicons.dev/icons?i=windows" width="48"/><br/> <sub>Windows</sub> </td> <td align="center"> <img src="https://skillicons.dev/icons?i=linux" width="48"/><br/> <sub>Linux</sub> </td> <td align="center"> <img src="https://cdn.simpleicons.org/fedora/51A2DA" width="48"/><br/> <sub>Fedora</sub> </td> </tr> </table>
+
 </p>
 
 ---

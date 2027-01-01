@@ -1,14 +1,11 @@
  
 <div align="center">
   <img
-  src="./assets/luis-banner.png"
-  width="100%"
-  alt="Luis Developer Banner"
-  style="
-    border-radius: 20px;
-    box-shadow: 0 0 20px rgba(56, 189, 248, 0.20);
-  "
-/>
+    src="./assets/luis-banner.png"
+    width="100%"
+    alt="Luis Developer Banner"
+  />
+</div>
 
   **Software Developer | .NET | Android | Web Development**
 

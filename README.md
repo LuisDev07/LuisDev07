@@ -1,7 +1,7 @@
  
 <div align="center">
   <img
-    src="./assets/luis-banner.png"
+    src="./assets/luis-banner.webp"
     width="100%"
     alt="Luis Developer Banner"
   />

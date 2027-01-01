@@ -6,9 +6,13 @@
     alt="Luis Developer Banner"
   />
 </div>
-
+<div align="center">
+ 
   **Software Developer | .NET | Android | Web Development**
+  
+ </div>
 
+<div align="center">
   <a href="https://github.com/LuisDev07">
     <img src="https://img.shields.io/badge/GitHub-LuisDev07-181717?style=for-the-badge&logo=github" />
   </a>
